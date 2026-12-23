@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "TRADE AI PRO MOBILE",
+    "slug": "trade-ai-pro-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.tradeaipro.mobile"
+    }
+  }
+}
